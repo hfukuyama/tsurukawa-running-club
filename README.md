@@ -1,6 +1,6 @@
-# Tsurukawa Running Team
+# Tsurukawa Running Club
 
-Tsurukawa Running Team の活動記録を掲載する静的HPです。
+Tsurukawa Running Club の活動記録を掲載する静的HPです。
 
 ## ローカル確認
 

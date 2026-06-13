@@ -1,8 +1,8 @@
-# Tsurukawa Running Team 活動記録ページ
+# Tsurukawa Running Club 活動記録ページ
 
 ## 概要
 
-このサイトは、Tsurukawa Running Team の活動記録をチーム内で仮共有するための静的HPです。Laravel や Vue は使わず、GitHub Pages で公開しやすい `index.html`、`styles.css`、`script.js` の構成にしています。
+このサイトは、Tsurukawa Running Club の活動記録をチーム内で仮共有するための静的HPです。Laravel や Vue は使わず、GitHub Pages で公開しやすい `index.html`、`styles.css`、`script.js` の構成にしています。
 
 ## ファイル構成
 
