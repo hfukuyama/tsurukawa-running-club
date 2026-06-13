@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tsurukawa Running Teamの活動記録ページ。鶴川周辺を中心に走るランニングチームの練習記録を紹介します。">
+  <title>Tsurukawa Running Team</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header" aria-label="サイトヘッダー">
+    <a class="brand" href="#top" aria-label="Tsurukawa Running Team トップへ">
+      <span class="brand-mark">TRT</span>
+      <span>Tsurukawa Running Team</span>
+    </a>
+    <nav class="site-nav" aria-label="メインナビゲーション">
+      <a href="#records">Records</a>
+      <a href="#team">Team</a>
+      <a href="#join">Join</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Machida / Tsurukawa Running Community</p>
+        <h1 id="hero-title">Tsurukawa Running Team</h1>
+        <p class="hero-lead">鶴川の街を起点に、仲間と積み重ねるランニングログ。</p>
+        <div class="hero-actions" aria-label="主要リンク">
+          <a class="button button-primary" href="#records">活動記録を見る</a>
+          <a class="button button-secondary" href="#join">参加について</a>
+        </div>
+      </div>
+      <dl class="hero-stats" aria-label="チームサマリー">
+        <div>
+          <dt>Weekly Run</dt>
+          <dd>Sat AM</dd>
+        </div>
+        <div>
+          <dt>Home Area</dt>
+          <dd>Tsurukawa</dd>
+        </div>
+        <div>
+          <dt>Distance</dt>
+          <dd>5-15km</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section intro-section" aria-labelledby="intro-title">
+      <div class="section-heading">
+        <p class="eyebrow">Team Rhythm</p>
+        <h2 id="intro-title">走った日を、チームの記録に。</h2>
+      </div>
+      <div class="intro-grid">
+        <article>
+          <span class="icon-chip">01</span>
+          <h3>気軽に集まる</h3>
+          <p>週末の朝を中心に、鶴川周辺の走りやすいコースで活動しています。</p>
+        </article>
+        <article>
+          <span class="icon-chip">02</span>
+          <h3>無理なく伸ばす</h3>
+          <p>距離やペースはその日のメンバーに合わせて調整し、継続を大切にします。</p>
+        </article>
+        <article>
+          <span class="icon-chip">03</span>
+          <h3>記録を残す</h3>
+          <p>活動後の写真やコメントを残し、チームの雰囲気が伝わるページに育てます。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section records-section" id="records" aria-labelledby="records-title">
+      <div class="section-heading section-heading-inline">
+        <div>
+          <p class="eyebrow">Activity Records</p>
+          <h2 id="records-title">最新の活動記録</h2>
+        </div>
+        <div class="record-filters" aria-label="活動記録フィルター">
+          <button class="filter-button is-active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="morning">Morning</button>
+          <button class="filter-button" type="button" data-filter="long">Long</button>
+        </div>
+      </div>
+
+      <div class="record-grid">
+        <article class="record-card" data-category="morning">
+          <img src="https://images.unsplash.com/photo-1502904550040-7534597429ae?auto=format&fit=crop&w=900&q=80" alt="朝のランニングコースを走るランナー">
+          <div class="record-body">
+            <time datetime="2026-06-07">2026.06.07</time>
+            <h3>鶴川駅前モーニングラン</h3>
+            <dl class="record-metrics">
+              <div><dt>距離</dt><dd>7.2km</dd></div>
+              <div><dt>ペース</dt><dd>5'48/km</dd></div>
+              <div><dt>参加</dt><dd>8名</dd></div>
+            </dl>
+            <p>朝の涼しい時間に駅前から川沿いへ。初参加メンバーも交えて、会話できるペースで走りました。</p>
+            <span class="record-place">鶴川駅 - 真光寺川周辺</span>
+          </div>
+        </article>
+
+        <article class="record-card" data-category="long">
+          <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=900&q=80" alt="坂道を走るランニンググループ">
+          <div class="record-body">
+            <time datetime="2026-05-24">2026.05.24</time>
+            <h3>丘陵コースビルドアップ</h3>
+            <dl class="record-metrics">
+              <div><dt>距離</dt><dd>12.5km</dd></div>
+              <div><dt>ペース</dt><dd>5'32/km</dd></div>
+              <div><dt>参加</dt><dd>6名</dd></div>
+            </dl>
+            <p>起伏のあるコースで後半にペースアップ。坂のリズムを確認しながら、しっかり負荷をかけました。</p>
+            <span class="record-place">鶴川 - 黒川方面</span>
+          </div>
+        </article>
+
+        <article class="record-card" data-category="morning">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=900&q=80" alt="公園の道を走るランナー">
+          <div class="record-body">
+            <time datetime="2026-05-10">2026.05.10</time>
+            <h3>新緑リカバリージョグ</h3>
+            <dl class="record-metrics">
+              <div><dt>距離</dt><dd>5.8km</dd></div>
+              <div><dt>ペース</dt><dd>6'20/km</dd></div>
+              <div><dt>参加</dt><dd>10名</dd></div>
+            </dl>
+            <p>前週のレース参加者が多かったため、ゆっくりめのリカバリー。フォームを整える時間にしました。</p>
+            <span class="record-place">鶴見川沿い</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="image-band" aria-label="ランニングチームのイメージ">
+      <img src="https://images.unsplash.com/photo-1571008887538-b36bb32f4571?auto=format&fit=crop&w=1600&q=80" alt="夕方の街を走るランナー">
+      <div>
+        <p class="eyebrow">Next Run</p>
+        <h2>次の一歩が、チームの記録になる。</h2>
+      </div>
+    </section>
+
+    <section class="section team-section" id="team" aria-labelledby="team-title">
+      <div class="section-heading">
+        <p class="eyebrow">About Us</p>
+        <h2 id="team-title">鶴川を走る、ローカルランニングチーム。</h2>
+      </div>
+      <div class="team-layout">
+        <p>
+          Tsurukawa Running Teamは、鶴川周辺で活動するランニングチームです。
+          速さだけではなく、続けやすさ、集まりやすさ、走った後の心地よさを大切にしています。
+        </p>
+        <ul class="team-list">
+          <li>初心者から経験者まで参加しやすいペース設計</li>
+          <li>週末朝を中心にした継続しやすい活動</li>
+          <li>鶴川周辺の街・川沿い・丘陵コースを活用</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section join-section" id="join" aria-labelledby="join-title">
+      <div>
+        <p class="eyebrow">Join Us</p>
+        <h2 id="join-title">一緒に走るメンバーを歓迎しています。</h2>
+        <p>参加方法や連絡先は、正式公開前にチーム内で確認してから掲載してください。</p>
+      </div>
+      <a class="button button-primary" href="mailto:sample@example.com">仮の連絡先</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Tsurukawa Running Team</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
