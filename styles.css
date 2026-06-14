@@ -351,6 +351,18 @@ h3 {
   object-fit: cover;
 }
 
+.record-card img.record-photo-latest {
+  object-position: 56% 48%;
+}
+
+.record-card img.record-photo-group {
+  object-position: center 52%;
+}
+
+.record-card img.record-photo-pair {
+  object-position: center 76%;
+}
+
 .record-body {
   padding: 22px;
 }

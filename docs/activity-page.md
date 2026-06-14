@@ -11,6 +11,7 @@
 - `script.js`: 活動記録の簡易フィルターを管理します。
 - `assets/trc-logo.jpg`: ヘッダーのクラブロゴです。
 - `assets/hero-team.jpg`: トップ画面のメイン写真です。
+- `assets/record-latest.jpg`、`assets/record-group.jpg`、`assets/record-pair.jpg`: 活動記録カードの写真です。
 - `docs/activity-page.md`: このドキュメントです。
 
 ## 活動記録の更新方法
@@ -25,6 +26,8 @@
 ## 画像の差し替え方法
 
 ヘッダーのロゴを変える場合は `assets/trc-logo.jpg` を同じファイル名で差し替えます。トップ画面の集合写真を変える場合は `assets/hero-team.jpg` を差し替えます。
+
+活動記録カードの写真を変える場合は、`assets/record-latest.jpg`、`assets/record-group.jpg`、`assets/record-pair.jpg` を差し替えます。縦長写真で顔が切れる場合は、`styles.css` の `record-photo-*` の `object-position` を調整します。
 
 GitHub Pagesで読み込めるよう、HTMLとCSSでは `./assets/...` の相対パスを使っています。画像を差し替える場合も、ファイル名を維持するとコード変更なしで更新できます。
 
