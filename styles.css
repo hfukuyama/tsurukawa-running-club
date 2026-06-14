@@ -102,9 +102,10 @@ a {
   position: relative;
   min-height: 92vh;
   display: grid;
-  align-items: end;
+  grid-template-rows: 1fr auto;
+  align-items: start;
   overflow: hidden;
-  padding: 132px clamp(18px, 5vw, 64px) 42px;
+  padding: clamp(118px, 16vh, 164px) clamp(18px, 5vw, 64px) 42px;
 }
 
 .hero-media,
@@ -130,7 +131,7 @@ a {
   position: relative;
   z-index: 1;
   width: min(820px, 100%);
-  padding-bottom: 110px;
+  align-self: start;
   text-shadow: 0 3px 22px rgba(0, 0, 0, 0.78);
 }
 
@@ -213,6 +214,7 @@ h3 {
 .hero-stats {
   position: relative;
   z-index: 2;
+  align-self: end;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   width: min(760px, 100%);
@@ -477,7 +479,7 @@ h3 {
 
   .hero {
     min-height: 900px;
-    padding-top: 158px;
+    padding-top: 172px;
   }
 
   .hero-media {
@@ -485,7 +487,7 @@ h3 {
   }
 
   .hero-content {
-    padding-bottom: 60px;
+    width: min(680px, 100%);
   }
 
   .section-heading-inline,
@@ -514,6 +516,7 @@ h3 {
 
   .hero {
     min-height: 820px;
+    padding-top: 156px;
   }
 
   .hero-media {
